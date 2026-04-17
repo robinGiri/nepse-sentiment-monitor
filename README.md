@@ -222,3 +222,4 @@ Sentiment tracking is for understanding market mood, not making investment decis
 **Status**: Active Development  
 **Last Updated**: January 19, 2026  
 **Version**: 1.0.0
+# nepse-sentiment-monitor
